@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bucket Storage - Universitas Pamulang</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="sidebar">
+      <h1 class="brand">Bucket Storage</h1>
+      <button id="btnCreateBucket" class="btn btn-primary btn-block">Buat bucket</button>
+      <ul id="bucketList" class="bucket-list" aria-label="Daftar bucket"></ul>
+      <div class="sidebar-footer">
+        <div id="totalUsage">Total terpakai: 0 B di 0 bucket</div>
+        <button id="btnReset" class="link-btn" title="Kembalikan data awal">Reset data demo</button>
+      </div>
+    </aside>
+
+    <!-- ===== MAIN ===== -->
+    <main class="main" id="mainArea">
+      <div class="toolbar">
+        <div class="crumbs" id="crumbs"></div>
+        <div class="actions">
+          <input id="searchInput" class="input search" type="search" placeholder="Cari nama..." autocomplete="off">
+          <button id="btnNewFolder" class="btn">Folder baru</button>
+          <button id="btnUpload" class="btn btn-primary">Unggah file</button>
+          <button id="btnDeleteBucket" class="btn btn-danger">Hapus bucket</button>
+          <input id="fileInput" type="file" multiple hidden>
+        </div>
+      </div>
+
+      <div id="dropzone" class="dropzone">
+        Seret file ke sini untuk mengunggah ke <b id="dropTarget"></b>
+      </div>
+
+      <section id="listing" class="card"></section>
+    </main>
+  </div>
+
+  <!-- ===== MODAL ===== -->
+  <div id="modalOverlay" class="overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 id="modalTitle"></h2>
+      <p id="modalMessage" class="modal-msg"></p>
+      <input id="modalInput" class="input" type="text" autocomplete="off">
+      <p id="modalError" class="modal-error"></p>
+      <div class="modal-actions">
+        <button id="modalCancel" class="btn">Batal</button>
+        <button id="modalOk" class="btn btn-primary">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/seed.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

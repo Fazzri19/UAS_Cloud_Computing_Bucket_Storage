@@ -1,0 +1,10 @@
+{
+  "name": "bucket-storage-uas",
+  "version": "1.0.0",
+  "description": "Simulasi Bucket Storage berbasis web - UAS Cloud Computing, Universitas Pamulang",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
